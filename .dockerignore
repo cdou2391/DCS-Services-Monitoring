@@ -1,0 +1,29 @@
+# Git
+.git
+.gitignore
+
+# Python
+**/__pycache__
+**/*.py[cod]
+**/*.pyo
+**/venv
+**/.venv
+**/env
+*.egg-info
+.eggs
+
+# Node
+**/node_modules
+**/.next
+**/npm-debug.log*
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# Misc
+*.md
+*.db
+.DS_Store

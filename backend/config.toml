@@ -1,0 +1,19 @@
+[app]
+name = "DCS Services Monitoring"
+env = "dev"
+
+[database]
+host = "10.102.33.71"
+name = "eureka_db"
+user = "inventory_user"
+port = 5432
+timeout = 10
+
+[auth]
+jwt_algorithm = "HS256"
+jwt_expire_minutes = 86400
+
+[ldap]
+base_url = "http://10.102.33.70:8003"
+login_path = "/auth/login"
+user_info_path = "/users/info"
