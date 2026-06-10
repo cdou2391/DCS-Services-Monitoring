@@ -68,7 +68,7 @@ desktop.ini
 # ── Docker ────────────────────────────────────────────────────────────────────
 .docker/
 
-# ── Security & audit reports containing sensitive data ────────────────────────
-security_audit_report.md
-security-pre-github-review.md
-reporting_readiness_audit.md
+# ── Documentation & reports ───────────────────────────────────────────────────
+*.md
+!README.md
+docs/
